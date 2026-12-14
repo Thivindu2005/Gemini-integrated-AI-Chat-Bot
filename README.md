@@ -14,7 +14,7 @@ A fast, responsive AI chatbot built with plain **HTML, CSS and JavaScript**, pow
 
 ### Demo GIF
 
-![Demo GIF](screenshots/demo.mp4)
+![Demo GIF](screenshots/demo.gif)
 
 ## Features
 
